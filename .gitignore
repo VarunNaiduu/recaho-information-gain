@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+.env
+.env.*
+*.log
+.cache/
+out/
+output/
+outputs/
+data/
+research_data/
+artifacts/
+*.csv
+*.jsonl
